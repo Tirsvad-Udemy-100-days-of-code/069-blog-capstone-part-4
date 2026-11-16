@@ -4,15 +4,16 @@
 | Key | Value |
 | --- | --- |
 | ID | BC-001 |
-| CrossReference | [SA-001] |
+| CrossReference | [SA-001], [PP-001], [MIL-009] |
 | Language | en |
-| Domain | it |
+| Domain | education |
 
 ## Version History
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
 | 2026-11-11 | Proposed | Jens Tirsvad Nielsen | AI as stand-in for S01 | Scope amended: the application code is in scope (S01 corrected the first prompt) | [3028e2d] |
-| 2026-11-11 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Accepted on a Go review, RC-008; autonomous, not independent | [3028e2d] |
+| 2026-11-11 | Deprecated | Jens Tirsvad Nielsen | AI as stand-in for S01 | Accepted on a Go review, RC-008; autonomous, not independent | [3028e2d] |
+| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added objective 8, success criterion 7, a scope item, an out-of-scope item, a risk and two constraints for the baseline milestone MIL-009; set the PO domain to education; reviewed in autonomous mode, not independent<br>Reviewed in RC-023: Go | pending |
 
 ---
 
@@ -41,6 +42,7 @@ A single repository can show what each lecture step produces (an image) and what
 5. Keep a traceable history: one branch and pull request per milestone.
 6. Build a working Flask blog: posts (read, create, edit, delete), user registration and login, an admin-only authorisation rule, a one-to-many relational database (users, posts, comments), comments for logged-in users and Gravatar pictures.
 7. Cover the logic with pytest tests and review the code against the programming checklist before each pull request.
+8. Bring the finished project to the common baseline of the framework: the adopted framework release, a README that lists only the documents of the repository, project URL metadata, the editor settings of the baseline, an `.env.example` in the framework's form that also lists the environment variable of the program, a screenshot tool that passes the shared checks and runs as an unprivileged user, and a traceability matrix that covers the documents ([MIL-009]).
 
 ## Scope
 
@@ -54,12 +56,14 @@ A single repository can show what each lecture step produces (an image) and what
 - Repository description and topics on the git host.
 - `pyproject.toml` (Python 3.13 or newer, pytest), Python `.gitignore`, `Doxyfile`, documented `.venv` setup with `python -m pip install --upgrade pip`.
 - A local opengrep scan before each push.
+- The baseline milestone [MIL-009]: the framework release, the README without the private framework files in its appendix, project URL metadata, `.editorconfig`, `.env.example`, the formatting and the unprivileged user of the screenshot tool, an updated traceability matrix, review records and a review of the wiki. It changes no behaviour of the program.
 
 ### Out of Scope
 
 - Hosting or deploying the blog, and any copy of the course starter or solution.
 - Reproducing the lecture's video or course material beyond short descriptions and own illustrations.
 - Publishing the course starting or end archive in the repository.
+- Any change to `src/`, `tests/`, `docs/images/` or the wiki pages in the baseline milestone [MIL-009]. That milestone starts the program on no public address, retakes no screenshot in the repository (the screenshot tool is tried once with a scratch output folder) and runs the tests only.
 
 ## Expected Benefits
 
@@ -87,6 +91,7 @@ The project supports the participant's learning goal in the bootcamp and the pra
 | 4 | Review | Every artifact `Accepted` with a `Go` review | `RC-*` records |
 | 5 | Security scan | 0 opengrep findings before each push | opengrep output |
 | 6 | Working blog | All four lecture requirements implemented; tests pass | `python -m pytest` result and the screenshots |
+| 7 | The baseline milestone is done (objective 8) | `framework/scripts/check-readme.sh`, `check-languages.sh` and `check-editorconfig.sh` exit with code 0, `shfmt -d scripts/screenshots/*.sh` finds no difference, `python -m pytest` passes, 100 % of the continuous integration (CI) checks of the pull request of [MIL-009] pass | The script exit codes and the pull request status on the git host |
 
 ## Risks
 
@@ -98,17 +103,20 @@ The project supports the participant's learning goal in the bootcamp and the pra
 | A token leaks into the repository | Credential exposure | Tokens are read from `.env` outside the repository, never printed, never committed |
 | Translations drift from English | Inconsistent wiki | English is authoritative; same page set; `check-languages.sh` |
 | Screenshots show personal data | Privacy loss | Use test data only |
+| The documents of the baseline milestone [MIL-009] change documents that were accepted earlier, and an AI stand-in for S01 reviews them | A defect is missed because the review is not independent | Every review record of the baseline says `Mode: autonomous, not independent`, `src/` and `tests/` are not changed, the tests run before and after, and the end-of-run summary lists the reviews for challenge |
 
 ## Assumptions
 
 - S01 is Product Owner, developer and reviewer.
-- The Product Owner domain language is English, domain IT.
+- The Product Owner (PO) language is English; the PO domain is education since [MIL-009] (it was information technology (IT) until then; the documents that [MIL-009] does not change keep the domain `it`, see the Open Issues of [PP-001]).
 - The git host wiki is enabled and the organisation holds `TOKEN_FOR_GITEA_WIKI`.
 - Screenshots come from the blog itself, run in a Docker container with example data.
 
 ## Constraints
 
 - Duration: the whole project is complete by 2026-11-30 (start 2026-11-11; the first end date, 2026-11-16, covered documentation only).
+- The baseline milestone [MIL-009] starts 2026-11-16 and is finished by 2026-11-30, the end date above, so the end date of the plan does not move. An AI stand-in for S01 reviews and accepts the changed documents.
+- The program has no secret in the repository: the secret key is read from the optional environment variable `BLOG_SECRET_KEY` at run time (without it a random key is made at each start), and `.env.example` holds empty placeholders only.
 - Python 3.13 or newer; a local `.venv`; pytest for tests; constants in `constants.py`.
 - Doxygen comments in the source code.
 - Folder structure `src/`, `tests/`, `docs/`.
@@ -137,3 +145,5 @@ Proceed — the scope is small, documentation only, and the lecture description 
 [SA-001]: ./stakeholder-analysis.md
 [335e45c]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/069-blog-capstone-part-4/commit/335e45c12d38b764705336eefde51af3c16930b2
 [3028e2d]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/069-blog-capstone-part-4/commit/3028e2d2f42bac50beb12082513c6319e62eca74
+[PP-001]: ./project-plan.md
+[MIL-009]: ./milestones/mil-009-framework-baseline.md

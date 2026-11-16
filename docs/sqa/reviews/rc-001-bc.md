@@ -63,6 +63,7 @@ Go — every Mandatory criterion passes in both tables. Stand-in decision: crite
 ---
 
 [BC-001]: ../../business-case.md
+[SA-001]: ../../stakeholder-analysis.md
 [QC-BC-001]: ../../../framework/qc/artifacts/qc-business-case.md
 [QC-LANG-001]: ../../../framework/qc/artifacts/qc-language-domain.md
 [335e45c]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/069-blog-capstone-part-4/commit/335e45c12d38b764705336eefde51af3c16930b2
