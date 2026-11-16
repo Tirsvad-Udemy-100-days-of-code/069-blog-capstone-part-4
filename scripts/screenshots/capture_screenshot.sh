@@ -9,10 +9,10 @@ root="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && { pwd -W 2>/dev/null || pwd
 export MSYS_NO_PATHCONV=1
 mkdir -p "$root/docs/images"
 docker build -q -t blog-screenshots \
-	-f "$root/scripts/screenshots/Dockerfile.screenshots" "$root/scripts/screenshots" >/dev/null
+  -f "$root/scripts/screenshots/Dockerfile.screenshots" "$root/scripts/screenshots" >/dev/null
 docker run --rm \
-	-v "$root:/repo:ro" \
-	-v "$root/docs/images:/out" \
-	-e PYTHONDONTWRITEBYTECODE=1 \
-	blog-screenshots \
-	bash /repo/scripts/screenshots/capture_in_container.sh "$@"
+  -v "$root:/repo:ro" \
+  -v "$root/docs/images:/out" \
+  -e PYTHONDONTWRITEBYTECODE=1 \
+  blog-screenshots \
+  bash /repo/scripts/screenshots/capture_in_container.sh "$@"
