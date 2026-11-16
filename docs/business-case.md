@@ -13,7 +13,7 @@
 | --- | --- | --- | --- | --- | --- |
 | 2026-11-11 | Proposed | Jens Tirsvad Nielsen | AI as stand-in for S01 | Scope amended: the application code is in scope (S01 corrected the first prompt) | [3028e2d] |
 | 2026-11-11 | Deprecated | Jens Tirsvad Nielsen | AI as stand-in for S01 | Accepted on a Go review, RC-008; autonomous, not independent | [3028e2d] |
-| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added objective 8, success criterion 7, a scope item, an out-of-scope item, a risk and two constraints for the baseline milestone MIL-009; set the PO domain to education; reviewed in autonomous mode, not independent<br>Reviewed in RC-023: Go | pending |
+| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added objective 8, success criterion 7, a scope item, an out-of-scope item, a risk and two constraints for the baseline milestone MIL-009; set the PO domain to education; reviewed in autonomous mode, not independent<br>Reviewed in RC-023: Go | [5ae9dfd] |
 
 ---
 
@@ -147,3 +147,4 @@ Proceed — the scope is small, documentation only, and the lecture description 
 [3028e2d]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/069-blog-capstone-part-4/commit/3028e2d2f42bac50beb12082513c6319e62eca74
 [PP-001]: ./project-plan.md
 [MIL-009]: ./milestones/mil-009-framework-baseline.md
+[5ae9dfd]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/069-blog-capstone-part-4/commit/5ae9dfded95d5dbe82dcba5d8e288280311f559e

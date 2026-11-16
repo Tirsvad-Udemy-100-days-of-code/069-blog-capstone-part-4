@@ -13,7 +13,7 @@
 | --- | --- | --- | --- | --- | --- |
 | 2026-11-11 | Proposed | Jens Tirsvad Nielsen | AI as stand-in for S01 | Scope amended: the application code is in scope (S01 corrected the first prompt) | [3028e2d] |
 | 2026-11-11 | Deprecated | Jens Tirsvad Nielsen | AI as stand-in for S01 | Accepted on a Go review, RC-010; autonomous, not independent | [3028e2d] |
-| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added the baseline gateway MIL-009 with its schedule row, scope coverage, dependency, risk and Gantt entries; recorded the domain, the open pull request #48, the prompt log, the missing workflow file, the traceability matrix and the unchanged suppression markers in the Planning Assumptions and Open Issues; replaced `synced` and `not yet synced` in the milestone column of the eight earlier gateways with links to their milestones on the git host; updated the Purpose; set the domain to education; reviewed in autonomous mode, not independent<br>Reviewed in RC-024: Go | pending |
+| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added the baseline gateway MIL-009 with its schedule row, scope coverage, dependency, risk and Gantt entries; recorded the domain, the open pull request #48, the prompt log, the missing workflow file, the traceability matrix and the unchanged suppression markers in the Planning Assumptions and Open Issues; replaced `synced` and `not yet synced` in the milestone column of the eight earlier gateways with links to their milestones on the git host; updated the Purpose; set the domain to education; reviewed in autonomous mode, not independent<br>Reviewed in RC-024: Go | [5ae9dfd] |
 
 ---
 
@@ -129,3 +129,4 @@ A No-Go on a gateway moves every later gateway by the rework time and may move t
 [ms-441]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/069-blog-capstone-part-4/milestone/441
 [MIL-009]: ./milestones/mil-009-framework-baseline.md
 [ms-590]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/069-blog-capstone-part-4/milestone/590
+[5ae9dfd]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/069-blog-capstone-part-4/commit/5ae9dfded95d5dbe82dcba5d8e288280311f559e

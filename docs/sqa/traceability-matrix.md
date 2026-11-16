@@ -11,7 +11,7 @@
 | --- | --- | --- | --- | --- | --- |
 | 2026-11-11 | Deprecated | Jens Tirsvad Nielsen | AI as stand-in for S01 | Initial version | [335e45c] |
 | 2026-11-11 | Deprecated | Jens Tirsvad Nielsen | AI as stand-in for S01 | Rows for MIL-004 to MIL-008 and RC-008 to RC-015 | [3028e2d] |
-| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added the rows for MIL-009, ADR-0001 and the wiki and the review records of the baseline; set the domain of BC-001 and PP-001 to education; added MIL-009 to the downstream links; corrected the paths of the link definitions of RC-008 to RC-015 | pending |
+| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added the rows for MIL-009, ADR-0001 and the wiki and the review records of the baseline; set the domain of BC-001 and PP-001 to education; added MIL-009 to the downstream links; corrected the paths of the link definitions of RC-008 to RC-015 | [5ae9dfd] |
 
 ---
 
@@ -98,3 +98,4 @@ Types with no instance yet have no row. `-` in Upstream means foundational, in D
 [RC-024]: ./reviews/rc-024-project-plan-baseline.md
 [RC-025]: ./reviews/rc-025-milestone-009.md
 [RC-026]: ./reviews/rc-026-wiki-baseline.md
+[5ae9dfd]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/069-blog-capstone-part-4/commit/5ae9dfded95d5dbe82dcba5d8e288280311f559e
